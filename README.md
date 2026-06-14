@@ -10,17 +10,14 @@ This project is part of the **Frontend Developer roadmap projects from roadmap.s
 https://roadmap.sh/projects/weather-app
 
 ## 🌐 Live Demo
-
-https://your-live-demo-link.com
-
+https://devkumar3631.github.io/weather_app/
 ---
 
 ## 📸 Screenshots
 
 ### Home Screen
 
-[![Preview](assests/image.png)](https://your-live-demo-link.com)
-
+[![Preview](assests/image.png)](https://devkumar3631.github.io/weather_app/)
 ## ✨ Features
 
 - 📍 Detect user's current location
