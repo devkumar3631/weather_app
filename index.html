@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <main>
+        <h1>Weather App</h1>
+        
+        <div class="search-container">
+            <form action="" id="form">
+                <button type="submit" class="icon-btn"><img src="assests/search.png" alt="search"></button>
+                <input type="text" name="city" id="city" placeholder="Search city...">
+                <button type="button" class="icon-btn" id="clear"><img src="assests/close.png" alt="clear"></button>
+               <button type="button" class="refresh-btn" id="refresh"><img src="assests/refresh.png" alt="refresh"></button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2 id="cityName">dehradun</h2>
+                <div id=current-temperature-container>
+                    <div id="current-icon">
+                        <img src="assests/clear-day.png" alt="">
+                    </div>
+                    <div id="current-temperature">
+                        <p>sunday | nov 14</p>
+                        <p>32Oc</p>
+                        <p>clear day</p>
+                    </div>
+                </div>
+                <div id="other-info">
+                    <div class="info" id="wind">
+                        <img src="assests/wind-1.png" alt="wind">
+                        <div>
+                            <p>37.5 Km/h</p>
+                            <p>Wind</p>
+                        </div>
+                    </div>
+                    <div class="info" id="rain">
+                        <img src="assests/rainy.png" alt="rain">
+                        <div>
+                            <p>74 %</p>
+                            <p>chances of rain</p>
+                        </div>
+                    </div>
+                    <div class="info" id="pressure">
+                        <img src="assests/pressure.png" alt="pressure">
+                        <div>
+                            <p>1010 mbar</p>
+                            <p>Pressure</p>
+                        </div>
+                    </div>
+                    <div class="info" id="humidity">
+                        <img src="assests/humidity.png" alt="humidity">
+                        <div>
+                            <p>83%</p>
+                            <p>Humidity</p>
+                        </div>
+                    </div>
+                </div>
+        </div>
+        
+        <div id="hourly-data">
+            <button id="left-btn">&#10094;</button>
+
+            <div class="scroll-container" id="scroll-container">
+            </div>   
+            <button id="right-btn">&#10095;</button>
+        </div>
+
+
+        <script src="script.js"> </script>
+    </main>
+</body>
+</html>

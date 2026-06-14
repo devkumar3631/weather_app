@@ -1,0 +1,323 @@
+*{
+    box-sizing: border-box;
+}
+
+:root{
+
+
+    --vsmall:8px;
+    --small:16px;
+    --smedium:24px;
+    --medium:32px;
+    --slarge:40px;
+    --mlarge:48px;
+    --large:56px;
+    --xlarge:64px;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    height:100vh;
+    margin:0;
+    
+}
+
+main{
+    width:100%;
+    padding: var(--smedium);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: var(--smedium);
+}
+
+
+main h1{
+    font-size: 600;
+    margin: 0;
+    padding: 0;
+}
+
+.search-container{
+    width:100%;
+    padding:var(--small);
+    display: flex;
+    justify-content: center;
+}
+
+#form{
+    width: 100%;
+    max-width: 600px;
+    height: var(--large);
+
+    display: flex;
+    align-items: center;
+    gap:var(--vsmall);
+
+    padding:0 var(--small);
+
+    
+    background:#fff;
+    border:1px solid #d6d6d6;
+    border-radius:16px;
+    
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+
+}
+
+#form input{
+    flex:1;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+
+    font-size: 1rem;
+    background: transparent;
+}
+
+.icon-btn{
+    flex-shrink: 0;
+    width:var(--medium);
+    height:var(--medium);
+
+    background:none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn img{
+    width:var(--smedium);
+    height:var(--smedium);
+    display: block;
+}
+
+.card{
+    max-width: 500px;
+    width: 100%;
+
+    background: #ffffff;
+    border-radius: var(--smedium);
+
+    padding: 1.5rem;
+  
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.08),
+        0 4px 10px rgba(0,0,0,0.05);
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card h2{
+    margin: 0;
+
+    font-size: 2rem;
+    font-weight: 700;
+    
+    text-transform: capitalize;
+    color:#1f2937;
+}
+
+
+#current-temperature-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: var(--smedium);
+    
+    border-bottom: 1px solid #e5e7eb;
+
+    padding: 1rem 0;
+}
+
+#current-icon img{
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+#current-temperature p{
+    margin: 0;
+}
+
+#current-temperature p:first-child{
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+#current-temperature p:nth-child(2){
+    font-size: 3rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+#current-temperature p:last-child{
+    font-size: 1rem;
+    text-transform: capitalize;
+    color: #4b5563;
+}
+
+#other-info{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:1rem;
+}
+
+.info{
+    display: flex;
+    align-items: center;
+
+    padding: 1rem;
+    
+    gap: 0.75rem;
+
+    /* background:#f8fafc; */
+    
+    align-items: center;
+
+    transition: transform 0.2s ease;
+}
+
+.info:hover{
+    transform: translatey(-2px);
+}
+
+.info img{
+    width: var(--slarge);
+    height: var(--slarge);
+    object-fit: contain;
+}
+
+.info div p{
+    margin: 0;
+}
+
+.info div p:first-child{
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.info div p:last-child{
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+
+#hourly-data{
+ /* overflow-x: auto; */
+ border: 1px solid black;
+ 
+ /* width: 650px; */
+ display: flex;
+ /* flex-direction: column; */
+ align-items: center;
+ gap:10px;
+  
+  width:90vw;
+}
+
+.scroll-container{
+    display: flex;
+    /* flex-direction: column; */
+    gap:1rem;
+
+    overflow-x: auto;
+    scroll-behavior:smooth;
+
+    /* width: 90vw; */
+
+    padding: 1rem;
+    
+    padding-top: 3rem;
+    -ms-overflow-style:none;
+    scrollbar-width:none;
+}
+
+
+.scroll-container::-webkit-scrollbar{
+    display:none;
+}
+
+.item{
+    min-width: 100px;
+    /* height: 150px; */
+    
+    padding: var(--small);
+
+    background:lightblue;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--vsmall);
+
+    border-radius: 10px;
+
+    flex-shrink: 0;
+
+}
+
+.item p{
+    margin: 0;
+}
+
+
+.hour-item {
+    position: relative;
+}
+
+.hour-item span{
+    font-size: 1rem;
+}
+
+.day-tag {
+    position: absolute;
+    top: -25px;
+    left: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+button{
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+
+    font-size: 1rem;
+}
+
+@media (max-width: 720px){
+
+    #current-temperature-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #current-icon img{
+        width: 90px;
+        height: 90px;
+    }
+
+    #current-temperature p:nth-child(2){
+        font-size: 2.5rem;
+    }
+
+    #other-info{
+        grid-template-columns: 1fr;
+    }
+
+    /* #hourly_data{
+        width:650px;
+    } */
+}
